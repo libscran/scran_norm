@@ -393,8 +393,8 @@
       <type>std::vector&lt; SizeFactor_ &gt;</type>
       <name>center_size_factors_blocked</name>
       <anchorfile>namespacescran__norm.html</anchorfile>
-      <anchor>a36ca8a8e37f0ddd646f1dfc508208e68</anchor>
-      <arglist>(const std::size_t num_cells, SizeFactor_ *const size_factors, const Block_ *const block, const std::size_t num_blocks, const CenterSizeFactorsBlockedOptions &amp;options)</arglist>
+      <anchor>a2b60dfdcec2b1fea31a789d76beeeaab</anchor>
+      <arglist>(const std::size_t num_cells, SizeFactor_ *const size_factors, const Block_ *const block, const Block_ num_blocks, const CenterSizeFactorsBlockedOptions &amp;options)</arglist>
     </member>
     <member kind="function">
       <type>void</type>

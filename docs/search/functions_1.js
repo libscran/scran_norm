@@ -2,7 +2,7 @@ var searchData=
 [
   ['cast_5findex_5fto_5fcontainer_5fsize_0',['cast_Index_to_container_size',['https://tatami-inc.github.io/tatami/namespacetatami.html#a32d5ae83f932e5ef00b12e7caf9a7cdc',1,'tatami']]],
   ['center_5fsize_5ffactors_1',['center_size_factors',['../namespacescran__norm.html#a353713e8b5bdf4efad1c678cc2307516',1,'scran_norm']]],
-  ['center_5fsize_5ffactors_5fblocked_2',['center_size_factors_blocked',['../namespacescran__norm.html#a36ca8a8e37f0ddd646f1dfc508208e68',1,'scran_norm']]],
+  ['center_5fsize_5ffactors_5fblocked_2',['center_size_factors_blocked',['../namespacescran__norm.html#a2b60dfdcec2b1fea31a789d76beeeaab',1,'scran_norm']]],
   ['center_5fspike_5fin_5ffactors_3',['center_spike_in_factors',['../namespacescran__norm.html#a422c682014542530ce017311cabb11dd',1,'scran_norm']]],
   ['center_5fspike_5fin_5ffactors_5fblocked_4',['center_spike_in_factors_blocked',['../namespacescran__norm.html#a0fb51ca5be21cb2a97ac13986ff12816',1,'scran_norm']]],
   ['check_5fsize_5ffactor_5fsanity_5',['check_size_factor_sanity',['../namespacescran__norm.html#a80034f4d92ab790c59098c46b5d4f1b2',1,'scran_norm']]],

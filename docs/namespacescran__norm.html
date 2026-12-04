@@ -107,7 +107,7 @@ $(function(){ initResizable(false); });
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscran__norm_1_1CenterSizeFactorsBlockedOptions.html">CenterSizeFactorsBlockedOptions</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Options for <code><a class="el" href="#a36ca8a8e37f0ddd646f1dfc508208e68">center_size_factors_blocked()</a></code>.  <a href="structscran__norm_1_1CenterSizeFactorsBlockedOptions.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Options for <code><a class="el" href="#a2b60dfdcec2b1fea31a789d76beeeaab">center_size_factors_blocked()</a></code>.  <a href="structscran__norm_1_1CenterSizeFactorsBlockedOptions.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structscran__norm_1_1CenterSizeFactorsOptions.html">CenterSizeFactorsOptions</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Options for <code><a class="el" href="#a353713e8b5bdf4efad1c678cc2307516">center_size_factors()</a></code>.  <a href="structscran__norm_1_1CenterSizeFactorsOptions.html#details">More...</a><br /></td></tr>
@@ -161,9 +161,9 @@ Functions</h2></td></tr>
 <tr class="memitem:a353713e8b5bdf4efad1c678cc2307516" id="r_a353713e8b5bdf4efad1c678cc2307516"><td class="memTemplParams" colspan="2">template&lt;typename SizeFactor_ &gt; </td></tr>
 <tr class="memitem:a353713e8b5bdf4efad1c678cc2307516"><td class="memTemplItemLeft" align="right" valign="top">SizeFactor_&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#a353713e8b5bdf4efad1c678cc2307516">center_size_factors</a> (const std::size_t num_cells, SizeFactor_ *const size_factors, const <a class="el" href="structscran__norm_1_1CenterSizeFactorsOptions.html">CenterSizeFactorsOptions</a> &amp;options)</td></tr>
 <tr class="separator:a353713e8b5bdf4efad1c678cc2307516"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a36ca8a8e37f0ddd646f1dfc508208e68" id="r_a36ca8a8e37f0ddd646f1dfc508208e68"><td class="memTemplParams" colspan="2">template&lt;typename SizeFactor_ , typename Block_ &gt; </td></tr>
-<tr class="memitem:a36ca8a8e37f0ddd646f1dfc508208e68"><td class="memTemplItemLeft" align="right" valign="top">std::vector&lt; SizeFactor_ &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#a36ca8a8e37f0ddd646f1dfc508208e68">center_size_factors_blocked</a> (const std::size_t num_cells, SizeFactor_ *const size_factors, const Block_ *const block, const std::size_t num_blocks, const <a class="el" href="structscran__norm_1_1CenterSizeFactorsBlockedOptions.html">CenterSizeFactorsBlockedOptions</a> &amp;options)</td></tr>
-<tr class="separator:a36ca8a8e37f0ddd646f1dfc508208e68"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2b60dfdcec2b1fea31a789d76beeeaab" id="r_a2b60dfdcec2b1fea31a789d76beeeaab"><td class="memTemplParams" colspan="2">template&lt;typename SizeFactor_ , typename Block_ &gt; </td></tr>
+<tr class="memitem:a2b60dfdcec2b1fea31a789d76beeeaab"><td class="memTemplItemLeft" align="right" valign="top">std::vector&lt; SizeFactor_ &gt;&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#a2b60dfdcec2b1fea31a789d76beeeaab">center_size_factors_blocked</a> (const std::size_t num_cells, SizeFactor_ *const size_factors, const Block_ *const block, const Block_ num_blocks, const <a class="el" href="structscran__norm_1_1CenterSizeFactorsBlockedOptions.html">CenterSizeFactorsBlockedOptions</a> &amp;options)</td></tr>
+<tr class="separator:a2b60dfdcec2b1fea31a789d76beeeaab"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a422c682014542530ce017311cabb11dd" id="r_a422c682014542530ce017311cabb11dd"><td class="memTemplParams" colspan="2">template&lt;typename SizeFactor_ &gt; </td></tr>
 <tr class="memitem:a422c682014542530ce017311cabb11dd"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="#a422c682014542530ce017311cabb11dd">center_spike_in_factors</a> (const std::size_t num_cells, SizeFactor_ *const endogenous, const std::vector&lt; SizeFactor_ * &gt; &amp;spike_ins, const <a class="el" href="structscran__norm_1_1CenterSpikeInFactorsOptions.html">CenterSpikeInFactorsOptions</a> &amp;options)</td></tr>
 <tr class="separator:a422c682014542530ce017311cabb11dd"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -389,8 +389,8 @@ template&lt;typename SizeFactor_ &gt; </div>
 
 </div>
 </div>
-<a id="a36ca8a8e37f0ddd646f1dfc508208e68" name="a36ca8a8e37f0ddd646f1dfc508208e68"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a36ca8a8e37f0ddd646f1dfc508208e68">&#9670;&#160;</a></span>center_size_factors_blocked()</h2>
+<a id="a2b60dfdcec2b1fea31a789d76beeeaab" name="a2b60dfdcec2b1fea31a789d76beeeaab"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2b60dfdcec2b1fea31a789d76beeeaab">&#9670;&#160;</a></span>center_size_factors_blocked()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -415,7 +415,7 @@ template&lt;typename SizeFactor_ , typename Block_ &gt; </div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const std::size_t</td>          <td class="paramname"><span class="paramname"><em>num_blocks</em></span>, </td>
+          <td class="paramtype">const Block_</td>          <td class="paramname"><span class="paramname"><em>num_blocks</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>

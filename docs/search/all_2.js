@@ -5,7 +5,7 @@ var searchData=
   ['center_2',['center',['../structscran__norm_1_1CenterSizeFactorsOptions.html#a2dfa25bb5094e18b536180a27efed78b',1,'scran_norm::CenterSizeFactorsOptions']]],
   ['center_5fsize_5ffactors_3',['center_size_factors',['../namespacescran__norm.html#a353713e8b5bdf4efad1c678cc2307516',1,'scran_norm']]],
   ['center_5fsize_5ffactors_2ehpp_4',['center_size_factors.hpp',['../center__size__factors_8hpp.html',1,'']]],
-  ['center_5fsize_5ffactors_5fblocked_5',['center_size_factors_blocked',['../namespacescran__norm.html#a36ca8a8e37f0ddd646f1dfc508208e68',1,'scran_norm']]],
+  ['center_5fsize_5ffactors_5fblocked_5',['center_size_factors_blocked',['../namespacescran__norm.html#a2b60dfdcec2b1fea31a789d76beeeaab',1,'scran_norm']]],
   ['center_5fspike_5fin_5ffactors_6',['center_spike_in_factors',['../namespacescran__norm.html#a422c682014542530ce017311cabb11dd',1,'scran_norm']]],
   ['center_5fspike_5fin_5ffactors_2ehpp_7',['center_spike_in_factors.hpp',['../center__spike__in__factors_8hpp.html',1,'']]],
   ['center_5fspike_5fin_5ffactors_5fblocked_8',['center_spike_in_factors_blocked',['../namespacescran__norm.html#a0fb51ca5be21cb2a97ac13986ff12816',1,'scran_norm']]],
