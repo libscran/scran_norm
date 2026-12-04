@@ -379,8 +379,8 @@
       <type>std::vector&lt; SizeFactor_ &gt;</type>
       <name>compute_mean_size_factor_blocked</name>
       <anchorfile>namespacescran__norm.html</anchorfile>
-      <anchor>a82a42100f46ec5f59f0eb508f131ef3e</anchor>
-      <arglist>(const std::size_t num_cells, const SizeFactor_ *const size_factors, const Block_ *const block, const std::size_t num_blocks, const ComputeMeanSizeFactorOptions &amp;options)</arglist>
+      <anchor>ae52c4e77f5c007080454fe55fae21ffb</anchor>
+      <arglist>(const std::size_t num_cells, const SizeFactor_ *const size_factors, const Block_ *const block, const Block_ num_blocks, const ComputeMeanSizeFactorOptions &amp;options)</arglist>
     </member>
     <member kind="function">
       <type>SizeFactor_</type>
@@ -407,8 +407,8 @@
       <type>std::vector&lt; SizeFactor_ &gt;</type>
       <name>center_spike_in_factors_blocked</name>
       <anchorfile>namespacescran__norm.html</anchorfile>
-      <anchor>ab3a00b25a3333303fde65aa27a182ba8</anchor>
-      <arglist>(const std::size_t num_cells, SizeFactor_ *const endogenous, const std::vector&lt; SizeFactor_ * &gt; &amp;spike_ins, const Block_ *const block, const std::size_t num_blocks, const CenterSpikeInFactorsBlockedOptions &amp;options)</arglist>
+      <anchor>a0fb51ca5be21cb2a97ac13986ff12816</anchor>
+      <arglist>(const std::size_t num_cells, SizeFactor_ *const endogenous, const std::vector&lt; SizeFactor_ * &gt; &amp;spike_ins, const Block_ *const block, const Block_ num_blocks, const CenterSpikeInFactorsBlockedOptions &amp;options)</arglist>
     </member>
     <member kind="function">
       <type>Float_</type>
