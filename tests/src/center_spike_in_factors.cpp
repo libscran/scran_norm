@@ -71,11 +71,18 @@ TEST_P(CenterSpikeInFactorsTest, Basic) {
 TEST_P(CenterSpikeInFactorsTest, Blocked) {
     const bool use_diag = GetParam();
 
-    std::vector<int> block;
-    block.insert(block.end(), 20, 3);
-    block.insert(block.end(), 30, 2);
-    block.insert(block.end(), 10, 0);
-    block.insert(block.end(), 40, 1);
+    // Creating a blocking vector of [3,3,3,...,2,2,2,...,0,0,0,...,1,1,1]
+    // We mix up the order to test that it doesn't affect the result.
+    std::vector<int> block_order { 3, 2, 0, 1 };
+    std::vector<int> block_lengths{ 10, 40, 30, 20 };
+    std::vector<int> block(std::accumulate(block_lengths.begin(), block_lengths.end(), 0));
+    std::vector<int> block_starts(block_lengths.size());
+    int sofar = 0;
+    for (auto b : block_order) {
+        std::fill_n(block.begin() + sofar, block_lengths[b], b);
+        block_starts[b] = sofar;
+        sofar += block_lengths[b];
+    }
 
     scran_norm::CenterSpikeInFactorsBlockedOptions opt;
     scran_norm::SizeFactorDiagnostics ediag, sdiag1, sdiag2;
@@ -90,17 +97,14 @@ TEST_P(CenterSpikeInFactorsTest, Blocked) {
         endog_sf.data(),
         { spike_sf1.data(), spike_sf2.data() },
         block.data(),
-        4,
+        static_cast<int>(block_order.size()),
         opt 
     );
 
     EXPECT_FLOAT_EQ(*std::min_element(centers.begin(), centers.end()), 1);
 
-    std::vector<int> bound_starts { 50, 60, 20, 0 };
-    std::vector<int> bound_lengths { 10, 40, 30, 20 };
-
-    for (int b = 0; b < 4; ++b) {
-        const auto bstart = bound_starts[b], blen = bound_lengths[b];
+    for (std::size_t b = 0, num_blocks = block_order.size(); b < num_blocks; ++b) {
+        const auto bstart = block_starts[b], blen = block_lengths[b];
         const auto scaled = centers[b] * blen;
         EXPECT_FLOAT_EQ(scaled, std::accumulate(endog_sf.begin() + bstart, endog_sf.begin() + bstart + blen, 0.0));
         EXPECT_FLOAT_EQ(scaled, std::accumulate(spike_sf1.begin() + bstart, spike_sf1.begin() + bstart + blen, 0.0));

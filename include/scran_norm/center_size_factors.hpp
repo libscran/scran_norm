@@ -105,7 +105,7 @@ std::vector<SizeFactor_> compute_mean_size_factor_blocked(
     const std::size_t num_cells,
     const SizeFactor_* const size_factors,
     const Block_* const block,
-    const std::size_t num_blocks,
+    const Block_ num_blocks,
     const ComputeMeanSizeFactorOptions& options
 ) {
     static_assert(std::is_floating_point<SizeFactor_>::value);
@@ -299,7 +299,7 @@ std::vector<SizeFactor_> center_size_factors_blocked(
     const std::size_t num_cells,
     SizeFactor_* const size_factors,
     const Block_* const block,
-    const std::size_t num_blocks,
+    const Block_ num_blocks,
     const CenterSizeFactorsBlockedOptions& options
 ) {
     ComputeMeanSizeFactorOptions copt;
@@ -367,7 +367,7 @@ std::vector<SizeFactor_> center_size_factors_blocked(
             throw std::runtime_error("'custom_centers' should be set for custom block centers"); 
         }
         const auto& custom = *(options.custom_centers);
-        if (custom.size() != num_blocks) {
+        if (!sanisizer::is_equal(custom.size(), num_blocks)) {
             throw std::runtime_error("length of 'custom_centers' should be equal to the number of blocks"); 
         }
 

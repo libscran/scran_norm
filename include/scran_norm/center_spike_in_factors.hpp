@@ -133,7 +133,7 @@ std::vector<SizeFactor_> center_spike_in_factors_blocked(
     SizeFactor_* const endogenous,
     const std::vector<SizeFactor_*>& spike_ins,
     const Block_* const block,
-    const std::size_t num_blocks,
+    const Block_ num_blocks,
     const CenterSpikeInFactorsBlockedOptions& options
 ) {
     CenterSizeFactorsBlockedOptions cent_opt;

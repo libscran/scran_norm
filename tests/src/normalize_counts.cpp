@@ -249,7 +249,7 @@ protected:
 
     template<typename Value_, typename Index_>
     static std::vector<Value_> extract(const tatami::Matrix<Value_, Index_>* x, int i) {
-        auto ext = x->dense_row();
+        auto ext = x->dense(true, tatami::Options());
         std::vector<Value_> buffer(x->ncol());
         auto ptr = ext->fetch(i, buffer.data());
         tatami::copy_n(ptr, x->ncol(), buffer.data());
