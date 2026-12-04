@@ -2,7 +2,7 @@ cmake_minimum_required(VERSION 3.14)
 
 project(
     scran_norm
-    VERSION 0.3.0
+    VERSION 0.3.1
     DESCRIPTION "Scaling normalization of single-cell data"
     LANGUAGES CXX
 )
@@ -26,7 +26,7 @@ if(SCRAN_NORM_FETCH_EXTERN)
 else()
     find_package(tatami_tatami 4.1.0 CONFIG REQUIRED)
     find_package(ltla_quickstats 0.2.0 CONFIG REQUIRED)
-    find_package(ltla_sanisizer 0.2.0 CONFIG REQUIRED)
+    find_package(ltla_sanisizer 0.3.0 CONFIG REQUIRED)
 endif()
 
 target_link_libraries(scran_norm INTERFACE tatami::tatami ltla::quickstats ltla::sanisizer)
